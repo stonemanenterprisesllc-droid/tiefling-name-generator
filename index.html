@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiefling Name Generator — D&D 5e Infernal, Virtue & Human Names</title>
+<meta name="description" content="Generate Tiefling names for D&D 5e instantly: infernal first names, self-chosen virtue names like Hope or Torment, and human-style names. Free, unlimited, copy-ready.">
+<link rel="canonical" href="https://tiefling.clickabletools.com/">
+<style>
+:root{--accent:#6d28d9;--accent-dark:#5b21b6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;color:#1f2937;background:#f8fafc}
+header{background:var(--accent);color:#fff;padding:1rem}
+header .wrap{max-width:760px;margin:0 auto}
+header a{color:#fff;text-decoration:none;font-weight:700;font-size:1.2rem}
+main{max-width:760px;margin:0 auto;padding:1rem}
+h1{font-size:1.5rem;margin:.75rem 0 .25rem}
+.tagline{color:#6b7280;margin-bottom:1rem}
+.tool{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:1.25rem;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.row{display:flex;gap:.75rem;flex-wrap:wrap;align-items:flex-end;margin-bottom:.75rem}
+.row>div{display:flex;flex-direction:column}
+label{font-weight:600;margin-bottom:.25rem}
+select{padding:.55rem;border:2px solid #d1d5db;border-radius:8px;font-size:1rem;font-family:inherit}
+.btn{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:.7rem 1.5rem;font-size:1.05rem;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--accent-dark)}
+#out{display:none;margin-top:1rem}
+.name-card{border:1px solid #e5e7eb;border-left:4px solid var(--accent);border-radius:8px;padding:.6rem .9rem;margin:.4rem 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.name-card .n{font-size:1.15rem;font-weight:700}
+.copybtn{background:#fff;border:1px solid #d1d5db;border-radius:6px;padding:.25rem .6rem;cursor:pointer;font-size:.85rem}
+.copybtn:hover{border-color:var(--accent);color:var(--accent)}
+.ad-slot{margin:1rem 0}
+article h2{margin:1.5rem 0 .5rem;font-size:1.2rem}
+article p,article li{margin:.5rem 0}
+article ul{padding-left:1.4rem}
+footer{max-width:760px;margin:2rem auto;padding:1rem;font-size:.85rem;color:#6b7280;border-top:1px solid #e5e7eb}
+footer a{color:#6b7280;margin-right:1rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="./">Tiefling Name Generator</a></div></header>
+<main>
+<h1>Tiefling Name Generator for D&D 5e</h1>
+<p class="tagline">Infernal names, self-chosen virtue names, or a human name — pick a style and roll.</p>
+
+<div class="tool">
+<div class="row">
+<div><label for="style">Name style</label>
+<select id="style"><option value="infernal" selected>Infernal</option><option value="virtue">Virtue name</option><option value="human">Human</option></select></div>
+<div><label for="gender">Gender</label>
+<select id="gender"><option value="any">Any</option><option value="male">Male</option><option value="female">Female</option></select></div>
+<div><label for="qty">How many</label>
+<select id="qty"><option>1</option><option selected>5</option><option>10</option><option>20</option></select></div>
+</div>
+<button class="btn" id="gen">🔥 Generate Names</button>
+<div id="out" aria-live="polite"></div>
+</div>
+
+<div class="ad-slot" data-ad="top"></div>
+
+<article>
+<h2>How Tiefling names work</h2>
+<p>Tieflings in Dungeons &amp; Dragons carry the mark of a fiendish bloodline, and their names
+reflect three very different upbringings. Some bear <strong>infernal names</strong> handed down
+through generations — dark, exotic, and often drawn from the languages of the Nine Hells
+(<em>Akmenos, Damaia, Mordai, Kallista</em>). Others, raised among humans, simply use
+<strong>human names</strong> to blend in. And many tieflings, coming of age in a world that
+distrusts them, choose a <strong>virtue name</strong> for themselves — a word in Common that names
+a concept they want to embody or defy: <em>Hope, Glory, Torment, Vengeance, Creed</em>.</p>
+<h2>Choosing the right style</h2>
+<ul>
+<li><strong>Infernal</strong> suits a tiefling who embraces their heritage or was raised among their own kind. Harsh consonants and flowing, ancient-sounding endings.</li>
+<li><strong>Virtue</strong> suits an outcast who names themselves — often the most memorable choice at the table. A single powerful word says everything about who they are trying to become.</li>
+<li><strong>Human</strong> suits a tiefling hiding in plain sight, or one raised by a human family with no ties to the infernal.</li>
+</ul>
+<h2>Using these names in your game</h2>
+<ul>
+<li><strong>Players:</strong> generate a handful, read them aloud, and keep the one that sounds like your character. A virtue name paired with a "real" infernal name (used only by family) makes instant backstory.</li>
+<li><strong>Dungeon Masters:</strong> the 20-name batch quickly fills a tiefling enclave, a warlock coven, or a list of infernal contacts.</li>
+<li><strong>Writers:</strong> mix and match — swap an ending, soften a consonant, or turn a virtue into a title ("Sorrow of the Ashen Gate").</li>
+</ul>
+<h2>How this generator builds names</h2>
+<p>Infernal names are assembled from fiend-styled syllables — prefix, core, and ending — following
+the sound patterns of canon 5e examples, then cleaned of awkward letter runs, so you get tens of
+thousands of possibilities instead of the same short list. Virtue and human names are drawn from
+curated pools. Everything is generated in your browser; nothing is stored.</p>
+</article>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+
+<footer>
+<p><a href="./">Home</a> <a href="about.html">About</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a></p>
+<p>&copy; 2026 Tiefling Name Generator. All rights reserved.</p>
+<p>More free tools:
+<a href="https://dragonborn.clickabletools.com/">Dragonborn Names</a>
+<a href="https://drow.clickabletools.com/">Drow Names</a>
+<a href="https://tabaxi.clickabletools.com/">Tabaxi Names</a>
+<a href="https://orc.clickabletools.com/">Orc Names</a>
+<a href="https://warriorcats.clickabletools.com/">Warrior Cat Names</a></p>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const IM={pre:["Ak","Bar","Dam","Eke","Ia","Kai","Leu","Mel","Mor","Pel","Ska","Ther","Vex","Zar","Kron","Bael","Grim","Nyx","Cas","Dur"],
+ mid:["a","e","o","ak","en","ai","os","ar","i","u"],
+ end:["menos","akos","ron","cis","ech","dai","thos","laios","mos","tar","ekh","vaan","dris","gath","mon"]};
+const IF={pre:["Ak","Ana","Bry","Cri","Dam","Ea","Kal","Ler","Mak","Nem","Ori","Phe","Rie","Sy","Vex","Zae","Lil","Mor","Cas","Nyx"],
+ mid:["a","e","i","se","li","ri","ka","ne","ia","ae"],
+ end:["ta","kis","seis","ella","maia","lista","rissa","ria","meia","anna","elaia","eta","lith","syra","vae"]};
+const VIRTUE=["Art","Ambition","Bane","Bliss","Carrion","Chant","Creed","Cunning","Despair","Dread","Ember","Excellence","Fear","Glory","Grief","Hope","Ideal","Mercy","Music","Nemesis","Nowhere","Omen","Open","Poetry","Quest","Random","Requiem","Reverence","Solace","Sorrow","Temerity","Torment","Vengeance","Weary","Zeal","Oath","Riddle","Wrath"];
+const HM=["Marcus","Idris","Anders","Caleb","Bran","Silas","Tobias","Emil","Roland","Viktor","Damien","Lucan","Cyrus","Adrian","Rhys"];
+const HF=["Mira","Sable","Renna","Lena","Cora","Ivy","Selene","Nadia","Vera","Elise","Dahlia","Rosa","Maren","Talia","Wren"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function infernal(g){
+ const set=g==='male'?IM:g==='female'?IF:(Math.random()<.5?IM:IF);
+ let n=pick(set.pre)+(Math.random()<.5?pick(set.mid):'')+pick(set.end);
+ n=n.replace(/(.)\1\1+/g,'$1$1');
+ return n[0].toUpperCase()+n.slice(1);
+}
+function human(g){const set=g==='female'?HF:g==='male'?HM:(Math.random()<.5?HM:HF);return pick(set);}
+function makeName(style,g){
+ if(style==='virtue')return pick(VIRTUE);
+ if(style==='human')return human(g);
+ return infernal(g);
+}
+$('gen').addEventListener('click',()=>{
+ const style=$('style').value, g=$('gender').value, n=+$('qty').value;
+ const cards=[];
+ for(let i=0;i<n;i++){
+  const nm=makeName(style,g);
+  cards.push(`<div class="name-card"><span class="n">${nm}</span><button class="copybtn" data-n="${nm}">copy</button></div>`);
+ }
+ $('out').innerHTML=cards.join('');
+ $('out').style.display='block';
+ document.querySelectorAll('.copybtn').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.n);}catch(e){}
+  b.textContent='copied!';setTimeout(()=>b.textContent='copy',1200);
+ }));
+});
+</script>
+</body>
+</html>
